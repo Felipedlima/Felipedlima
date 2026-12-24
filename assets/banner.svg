@@ -2,9 +2,6 @@
   <title id="t">Felipe de Lima, Offensive Security</title>
   <desc id="d">Banner with a terminal listing penetration testing, bug bounty recon and security automation</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0e14"/><stop offset="1" stop-color="#1a0d12"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#ff3b4e" stop-opacity=".28"/><stop offset="1" stop-color="#ff3b4e" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ff3b4e" stroke-opacity=".07"/></pattern>
     <clipPath id="c"><rect width="1200" height="340" rx="16"/></clipPath>
   </defs>
   <style>
@@ -17,18 +14,13 @@
     @media (prefers-reduced-motion:reduce){.l,.cur{animation:none}}
   </style>
   <g clip-path="url(#c)">
-    <rect width="1200" height="340" fill="url(#bg)"/>
-    <rect width="1200" height="340" fill="url(#grid)"/>
-    <circle cx="1010" cy="60" r="380" fill="url(#glow)"/>
-    <rect width="6" height="340" fill="#ff3b4e"/>
+    <rect width="1200" height="340" fill="#11141b"/>
   </g>
-  <text class="m" x="64" y="112" font-size="22" fill="#ff5c6c">root@felipe:~#</text>
-  <text class="s" x="62" y="180" font-size="60" font-weight="700" fill="#f5f7fa">Felipe de Lima</text>
-  <text class="m" x="64" y="228" font-size="27" fill="#c3cad5">Offensive Security</text>
-  <rect x="64" y="252" width="72" height="4" fill="#ff3b4e"/>
+  <text class="s" x="62" y="172" font-size="60" font-weight="700" fill="#f5f7fa">Felipe de Lima</text>
+  <text class="m" x="64" y="220" font-size="27" fill="#c3cad5">Offensive Security</text>
   <g>
-    <rect x="640" y="46" width="500" height="248" rx="12" fill="#0a0c11" stroke="#3a2029"/>
-    <path d="M640 84H1140" stroke="#3a2029"/>
+    <rect x="640" y="46" width="500" height="248" rx="12" fill="#0a0c11" stroke="#2b303b"/>
+    <path d="M640 84H1140" stroke="#2b303b"/>
     <circle cx="664" cy="65" r="6" fill="#ff5f57"/><circle cx="686" cy="65" r="6" fill="#febc2e"/><circle cx="708" cy="65" r="6" fill="#28c840"/>
     <g class="m" font-size="21">
       <text x="664" y="122" fill="#f5f7fa"><tspan fill="#ff5c6c">$</tspan> cat focus.txt</text>
