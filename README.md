@@ -1,18 +1,21 @@
-<img src="./assets/banner.svg" width="100%" alt="Felipe de Lima, Offensive Security: penetration testing, bug bounty recon and security automation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="822" alt="Felipe de Lima, Offensive Security: penetration testing, bug bounty recon and security automation">
+</picture>
 
 ### Tools
 
 <p>
-<img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c&logo=kalilinux" />
-<img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c&logo=burpsuite" />
-<img alt="Nmap" src="https://img.shields.io/badge/Nmap-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c" />
-<img alt="Metasploit" src="https://img.shields.io/badge/Metasploit-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c&logo=metasploit" />
-<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c&logo=wireshark" />
-<img alt="sqlmap" src="https://img.shields.io/badge/sqlmap-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c" />
-<img alt="Nuclei" src="https://img.shields.io/badge/Nuclei-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c" />
-<img alt="Python" src="https://img.shields.io/badge/Python-3a1820?style=for-the-badge&labelColor=3a1820&logoColor=ff5c6c&logo=python" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/kali-linux-dark.svg"><img src="./assets/tools/kali-linux-light.svg" height="32" alt="Kali Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/nmap-dark.svg"><img src="./assets/tools/nmap-light.svg" height="32" alt="Nmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/nuclei-dark.svg"><img src="./assets/tools/nuclei-light.svg" height="32" alt="Nuclei"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/burp-suite-dark.svg"><img src="./assets/tools/burp-suite-light.svg" height="32" alt="Burp Suite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/sqlmap-dark.svg"><img src="./assets/tools/sqlmap-light.svg" height="32" alt="sqlmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/python-dark.svg"><img src="./assets/tools/python-light.svg" height="32" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/metasploit-dark.svg"><img src="./assets/tools/metasploit-light.svg" height="32" alt="Metasploit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools/wireshark-dark.svg"><img src="./assets/tools/wireshark-light.svg" height="32" alt="Wireshark"></picture>
 </p>
 
 ### Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ff3b4e?style=for-the-badge)](https://www.linkedin.com/in/felipe-de-lima-044598308)
+<a href="https://www.linkedin.com/in/felipe-de-lima-044598308"><img src="./assets/linkedin.svg" height="32" alt="LinkedIn"></a>
